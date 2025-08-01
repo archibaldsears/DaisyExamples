@@ -1,0 +1,5 @@
+{
+  "terminal.integrated.defaultProfile.osx": "zsh",
+  "terminal.integrated.startInInteractiveShell": true,
+  "terminal.integrated.defaultLocation": "editor"
+}
